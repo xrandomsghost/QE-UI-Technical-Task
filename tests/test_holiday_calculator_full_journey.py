@@ -17,4 +17,5 @@ def test_page_opens(page, days_per_week, expected_annual):
     page.get_by_role("textbox", name="Number of days worked per").click()
     page.get_by_role("textbox", name="Number of days worked per").fill(str(days_per_week))
     page.get_by_role("button", name="Continue").click()
+    page.screenshot(path="artefacts/" + str(days_per_week) + ".png", full_page=True)
     expect(page.get_by_text(f"{expected_annual:.0f} hours and 0 minutes holiday for the year"))
