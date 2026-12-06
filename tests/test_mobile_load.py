@@ -1,6 +1,5 @@
 from playwright.sync_api import sync_playwright, Playwright
 
-
 def test_mobile_load(playwright: Playwright):
     iphone_17_pro = playwright.devices['iPhone 17 Pro']
     browser = playwright.webkit.launch(headless=False, slow_mo=1000)
