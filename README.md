@@ -1,2 +1,7 @@
 # QE-UI-Technical-Task
 
+To setup pip install -r requirements.txt
+
+Pytest settings
+Headed so tests can be seen - this would be disabled in a pipeline for performance reasons
+Slowmo enabled so tests can be seen at a slow pace with headed being enabled
