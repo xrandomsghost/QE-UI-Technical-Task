@@ -14,3 +14,6 @@ As i don't have access to the API itself, further checks can be done to make sur
 
 Update python version
 venv is set to Python 12 which is EoL for active support so updating will be good for security
+
+Update types of testing
+At the moment i have got happy and negative paths but if i had access to say API i would cover it more with regression, funcational etc. 
