@@ -17,3 +17,6 @@ venv is set to Python 12 which is EoL for active support so updating will be goo
 
 Update types of testing
 At the moment i have got happy and negative paths but if i had access to say API i would cover it more with regression, funcational etc. 
+
+Using Page Object Model (POM)
+Havent used this before so must of the tests are heavily repeated in steps so using POM could reduced this by a lot.
