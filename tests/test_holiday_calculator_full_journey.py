@@ -5,6 +5,8 @@ from playwright.sync_api import expect
     (3.5, 19.6),
     (2.5, 14),
 ])
+
+@pytest.mark.happy_path
 def test_page_opens(page, days_per_week, expected_annual):
     page.goto("https://www.gov.uk/calculate-your-holiday-entitlement")
     page.get_by_role("button", name="Start now").click()

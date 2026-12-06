@@ -6,6 +6,7 @@ from playwright.sync_api import expect
     ("ghj", "ghj", "ghj"),
 ])
 
+@pytest.mark.negative_path
 def test_compressed_hours(page, day, month, year):
     page.goto("https://www.gov.uk/calculate-your-holiday-entitlement")
     page.get_by_role("button", name="Start now").click()

@@ -1,5 +1,7 @@
-from playwright.sync_api import sync_playwright, Playwright
+from playwright.sync_api import Playwright
+import pytest
 
+@pytest.mark.smoke
 def test_firefox_load(playwright: Playwright):
     firefox = playwright.firefox
     browser = firefox.launch(headless=False, slow_mo=1000)

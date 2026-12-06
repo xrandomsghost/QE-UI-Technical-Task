@@ -6,6 +6,8 @@ from playwright.sync_api import expect
     (25, 4.5, 140),
     (37.5, 5, 210),
 ])
+
+@pytest.mark.happy_path
 def test_compressed_hours(page, weekly_hours, days_per_week, expected_annual):
     page.goto("https://www.gov.uk/calculate-your-holiday-entitlement")
     page.get_by_role("button", name="Start now").click()
