@@ -11,3 +11,6 @@ I haven't used videos in this as GitHub has file limits and i didn't want to ris
 
 API/validation checks
 As i don't have access to the API itself, further checks can be done to make sure the API is giving the right responses too for example making sure it only accepts numbers and not strings. Test for the correct date format.
+
+Update python version
+venv is set to Python 12 which is EoL for active support so updating will be good for security
