@@ -1,6 +1,9 @@
+"""
+    Tests for an end of year date 2002 and 2001
+"""
+
 import pytest
 from playwright.sync_api import expect
-
 
 @pytest.mark.parametrize("day, month, year", [
     ("02", "02", "2002"),

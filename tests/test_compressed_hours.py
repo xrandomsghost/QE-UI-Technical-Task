@@ -1,3 +1,7 @@
+"""
+    A happy path test for returning expected annual leave
+"""
+
 import pytest
 from playwright.sync_api import expect
 

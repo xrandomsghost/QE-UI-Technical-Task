@@ -1,3 +1,7 @@
+"""
+    A smoke test for desktop chrome loading
+"""
+
 import pytest
 
 @pytest.mark.smoke

@@ -1,3 +1,7 @@
+"""
+    A happy path test for how much annual leave for days peer week
+"""
+
 import pytest
 from playwright.sync_api import expect
 

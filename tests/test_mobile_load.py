@@ -1,3 +1,7 @@
+"""
+    A smoke test for iPhone 17
+"""
+
 from playwright.sync_api import Playwright
 import pytest
 

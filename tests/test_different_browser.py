@@ -1,3 +1,7 @@
+"""
+    A smoke test for Firefox
+"""
+
 from playwright.sync_api import Playwright
 import pytest
 
