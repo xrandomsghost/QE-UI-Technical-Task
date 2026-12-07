@@ -10,7 +10,7 @@ from playwright.sync_api import expect
     ("01", "01", "2001"),
 ])
 
-@pytest.mark.happy_path
+@pytest.mark.negative_path
 def test_invalid_end_year(page, day, month, year):
     page.goto("https://www.gov.uk/calculate-your-holiday-entitlement")
     page.get_by_role("button", name="Start now").click()
