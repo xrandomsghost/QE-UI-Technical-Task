@@ -4,6 +4,6 @@
 To setup pip install -r requirements.txt
 
 ### Pytest settings
-Headed so tests can be seen - this would be disabled in a pipeline for performance reasons
-Slowmo enabled so tests can be seen at a slow pace with headed being enabled
-Chrome is by default and hasnt been changed unless stated
+- Headed so tests can be seen - this would be disabled in a pipeline for performance reasons
+- Slowmo enabled so tests can be seen at a slow pace with headed being enabled
+- Chrome is by default and hasnt been changed unless stated
