@@ -1,6 +1,8 @@
 # QE-UI-Technical-Task
 
 ### Setup
+Install Python 3.12
+Your IDE of choice.
 To setup pip install -r requirements.txt
 
 ### Pytest settings
