@@ -1,5 +1,5 @@
 """
-    A quick accessibility check
+    A quick accessibility check. This test can be considered flakey due the fact that at the moment it has known failures but if they are updated then the report isnt needed.
 """
 
 import pytest
